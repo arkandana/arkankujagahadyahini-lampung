@@ -72,8 +72,19 @@ document.querySelectorAll("#cover .fade").forEach((el, i) => {
 // musik
 const bgm = $("#bgm"), mbtn = $("#musicBtn");
 
+// Pastikan posisi awal berada di detik ke-5 saat audio siap dimuat
+bgm.addEventListener("loadedmetadata", () => {
+  if (bgm.currentTime < 5) {
+    bgm.currentTime = 5;
+  }
+});
+
 function setMusic(on) {
   if (on) {
+    // Atur ke detik 5 jika musik baru mulai atau belum melewati detik 5
+    if (bgm.currentTime < 5) {
+      bgm.currentTime = 5;
+    }
     bgm.play().then(() => {
       mbtn.classList.add("spin");
     }).catch((e) => {
