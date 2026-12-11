@@ -9,8 +9,8 @@ const CONFIG = {
   weddingDate: "2026-12-26T08:00:00+08:00",
   weddingDateText: "Sabtu, 26 Desember 2026",
   events: [
-    { title: "Akad Nikah", date: "Minggu, 20 Desember 2026", time: "08.00 WIB", place: "Hotel Grasia Semarang", address: "Hotel Grasia Semarang, Aula Astina, Jl. Letnan Jenderal S. Parman No.29,  Kec. Gajahmungkur, Kota Semarang, Jawa Tengah" },
-    { title: "Resepsi", date: "Minggu, 20 Desember 2026", time: "11.00 - 13.00 WIB", place: "Hotel Grasia Semarang", address: "Hotel Grasia Semarang, Aula Astina, Jl. Letnan Jenderal S. Parman No.29,  Kec. Gajahmungkur, Kota Semarang, Jawa Tengah" },
+    { title: "Akad Nikah", date: "Minggu, 20 Desember 2026", time: "08.00 WIB", place: "Hotel Grasia Semarang", address: "Hotel Grasia Semarang, Aula Merapi, Jl. Letnan Jenderal S. Parman No.29,  Kec. Gajahmungkur, Kota Semarang, Jawa Tengah" },
+    { title: "Resepsi", date: "Minggu, 20 Desember 2026", time: "11.00 - 13.00 WIB", place: "Hotel Grasia Semarang", address: "Hotel Grasia Semarang, Aula Merapi, Jl. Letnan Jenderal S. Parman No.29,  Kec. Gajahmungkur, Kota Semarang, Jawa Tengah" },
     { title: "Ngunduh Mantu", date: "Sabtu, 26 Desember 2026", time: "08.00 WIB - selesai", place: "Museum Lampung", address: "Auditorium Hall Museum Lampung, Jl. ZA. Pagar Alam No.64, Kelurahan Gedong Meneng, Kecamatan Rajabasa, Kota Bandar Lampung" }
   ],
   mapUrl: "https://maps.app.goo.gl/rtmtfp6zevegSoNv8",
